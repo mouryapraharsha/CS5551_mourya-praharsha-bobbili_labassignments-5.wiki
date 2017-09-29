@@ -17,3 +17,7 @@ registration page has been created, so that user can fill the details and get si
 ![](https://github.com/mouryapraharsha/CS5551_mourya-praharsha-bobbili_labassignments-5/blob/master/documentation/9.jpeg)
 ![](https://github.com/mouryapraharsha/CS5551_mourya-praharsha-bobbili_labassignments-5/blob/master/documentation/8.jpeg)
 ![](https://github.com/mouryapraharsha/CS5551_mourya-praharsha-bobbili_labassignments-5/blob/master/documentation/7.jpeg)
+![](https://github.com/mouryapraharsha/CS5551_mourya-praharsha-bobbili_labassignments-5/blob/master/documentation/5.jpeg)
+
+![](https://github.com/mouryapraharsha/CS5551_mourya-praharsha-bobbili_labassignments-5/blob/master/documentation/4.jpeg)
+![](https://github.com/mouryapraharsha/CS5551_mourya-praharsha-bobbili_labassignments-5/blob/master/documentation/6.jpeg)
